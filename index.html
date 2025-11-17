@@ -1,0 +1,1976 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Medicare Bundle That Saves You Money Every Year | Giardini Medicare</title>
+    <meta name="description" content="Discover how to save thousands on Medicare coverage with a smarter bundling strategy. Lower premiums today AND lower rate increases tomorrow.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Sora:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <style>
+        /* CSS Variables for easy theming */
+        :root {
+            --primary-blue: #0967b7;
+            --primary-blue-light: #1a7fd4;
+            --primary-blue-dark: #054d8a;
+            --primary-green: #78ac19;
+            --primary-green-light: #8dc42b;
+            --primary-green-dark: #5d8813;
+            --text-dark: #1a1a1a;
+            --text-light: #4a4a4a;
+            --text-muted: #6b7280;
+            --bg-light: #ffffff;
+            --bg-section: #f8f9fa;
+            --bg-gradient-light: #fafbfc;
+            --border-color: #e0e0e0;
+            --shadow-sm: 0 1px 3px rgba(0,0,0,0.05);
+            --shadow-md: 0 4px 20px rgba(0,0,0,0.08);
+            --shadow-lg: 0 10px 40px rgba(0,0,0,0.12);
+            --shadow-xl: 0 20px 60px rgba(0,0,0,0.15);
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+            line-height: 1.7;
+            color: var(--text-dark);
+            background-color: var(--bg-light);
+            overflow-x: hidden;
+        }
+
+        h1, h2, h3, h4, h5, h6 {
+            font-family: 'Sora', sans-serif;
+            font-weight: 700;
+            line-height: 1.2;
+            letter-spacing: -0.02em;
+        }
+
+        .container {
+            max-width: 1280px;
+            margin: 0 auto;
+            padding: 0 24px;
+        }
+
+        /* Smooth Fade-In Animation */
+        @keyframes fadeInUp {
+            from {
+                opacity: 0;
+                transform: translateY(30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        @keyframes fadeIn {
+            from {
+                opacity: 0;
+            }
+            to {
+                opacity: 1;
+            }
+        }
+
+        @keyframes scaleIn {
+            from {
+                opacity: 0;
+                transform: scale(0.95);
+            }
+            to {
+                opacity: 1;
+                transform: scale(1);
+            }
+        }
+
+        @keyframes slideInLeft {
+            from {
+                opacity: 0;
+                transform: translateX(-30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateX(0);
+            }
+        }
+
+        @keyframes slideInRight {
+            from {
+                opacity: 0;
+                transform: translateX(30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateX(0);
+            }
+        }
+
+        @keyframes pulse {
+            0%, 100% {
+                transform: scale(1);
+            }
+            50% {
+                transform: scale(1.05);
+            }
+        }
+
+        .animate-fade-in {
+            animation: fadeIn 0.8s ease-out forwards;
+        }
+
+        .animate-fade-up {
+            animation: fadeInUp 0.8s ease-out forwards;
+        }
+
+        .animate-scale {
+            animation: scaleIn 0.6s ease-out forwards;
+        }
+
+        /* Header */
+        header {
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            background: rgba(255, 255, 255, 0.85);
+            backdrop-filter: blur(20px) saturate(180%);
+            border-bottom: 1px solid var(--border-color);
+            padding: 20px 0;
+            transition: all 0.3s ease;
+        }
+
+        .header-content {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 20px;
+        }
+
+        .logo-section {
+            display: flex;
+            flex-direction: column;
+            gap: 4px;
+        }
+
+        .logo {
+            font-family: 'Sora', sans-serif;
+            font-size: 1.6rem;
+            font-weight: 800;
+            background: linear-gradient(135deg, var(--primary-blue) 0%, var(--primary-blue-light) 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+            letter-spacing: -0.02em;
+        }
+
+        .tagline {
+            font-size: 0.85rem;
+            color: var(--text-muted);
+            font-weight: 500;
+            font-style: italic;
+        }
+
+        .header-contact {
+            display: flex;
+            flex-direction: column;
+            align-items: flex-end;
+            gap: 4px;
+        }
+
+        .phone {
+            font-size: 1.4rem;
+            font-weight: 700;
+            color: var(--primary-blue);
+            text-decoration: none;
+            transition: all 0.3s ease;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+        .phone:hover {
+            color: var(--primary-green);
+            transform: scale(1.02);
+        }
+
+        .header-email {
+            font-size: 0.9rem;
+            color: var(--text-muted);
+            text-decoration: none;
+            transition: color 0.3s ease;
+        }
+
+        .header-email:hover {
+            color: var(--primary-blue);
+        }
+
+        .header-cta-button {
+            display: inline-block;
+            padding: 12px 28px;
+            background: linear-gradient(135deg, var(--primary-green) 0%, var(--primary-green-dark) 100%);
+            color: white !important;
+            text-decoration: none;
+            border-radius: 100px;
+            font-weight: 700;
+            font-size: 0.95rem;
+            transition: all 0.3s ease;
+            box-shadow: 0 4px 15px rgba(120, 172, 25, 0.3);
+            border: none;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+        }
+
+        .header-cta-button:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 6px 20px rgba(120, 172, 25, 0.4);
+            background: linear-gradient(135deg, var(--primary-green-dark) 0%, var(--primary-green) 100%);
+        }
+
+        /* Hero Section */
+        .hero {
+            position: relative;
+            background: linear-gradient(135deg, #0967b7 0%, #055a99 50%, #054d8a 100%);
+            color: white;
+            padding: 100px 24px 120px;
+            text-align: center;
+            overflow: hidden;
+        }
+
+        .hero::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background:
+                radial-gradient(circle at 20% 50%, rgba(120, 172, 25, 0.15) 0%, transparent 50%),
+                radial-gradient(circle at 80% 80%, rgba(26, 127, 212, 0.15) 0%, transparent 50%),
+                radial-gradient(circle at 40% 20%, rgba(255, 255, 255, 0.05) 0%, transparent 40%);
+            pointer-events: none;
+        }
+
+        .hero::after {
+            content: '';
+            position: absolute;
+            bottom: -2px;
+            left: 0;
+            right: 0;
+            height: 120px;
+            background: var(--bg-light);
+            clip-path: polygon(0 50%, 100% 0, 100% 100%, 0 100%);
+        }
+
+        .hero-content {
+            position: relative;
+            z-index: 1;
+            max-width: 1100px;
+            margin: 0 auto;
+        }
+
+        .hero h1 {
+            font-size: 3.5rem;
+            margin-bottom: 30px;
+            line-height: 1.15;
+            font-weight: 800;
+            letter-spacing: -0.03em;
+            animation: fadeInUp 0.8s ease-out 0.2s both;
+        }
+
+        .hero h1 .highlight {
+            background: linear-gradient(135deg, #78ac19 0%, #a0d636 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+            display: inline-block;
+        }
+
+        .hero .subtitle {
+            font-size: 1.35rem;
+            margin-bottom: 50px;
+            opacity: 0.95;
+            max-width: 850px;
+            margin-left: auto;
+            margin-right: auto;
+            font-weight: 400;
+            line-height: 1.6;
+            animation: fadeInUp 0.8s ease-out 0.4s both;
+        }
+
+        .hero .highlight-box {
+            background: rgba(255, 255, 255, 0.1);
+            backdrop-filter: blur(20px) saturate(180%);
+            padding: 50px;
+            border-radius: 24px;
+            margin: 50px auto 0;
+            max-width: 800px;
+            border: 1px solid rgba(255, 255, 255, 0.2);
+            box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3);
+            animation: scaleIn 0.8s ease-out 0.6s both;
+            position: relative;
+        }
+
+        .hero .highlight-box::before {
+            content: '';
+            position: absolute;
+            top: -1px;
+            left: -1px;
+            right: -1px;
+            bottom: -1px;
+            background: linear-gradient(135deg, rgba(120, 172, 25, 0.3), rgba(26, 127, 212, 0.3));
+            border-radius: 24px;
+            z-index: -1;
+            opacity: 0;
+            transition: opacity 0.3s ease;
+        }
+
+        .hero .highlight-box:hover::before {
+            opacity: 1;
+        }
+
+        .hero .highlight-box .icon {
+            font-size: 3rem;
+            margin-bottom: 20px;
+            display: inline-block;
+            animation: pulse 2s ease-in-out infinite;
+        }
+
+        .hero .highlight-box h2 {
+            font-size: 2rem;
+            margin-bottom: 20px;
+            font-weight: 700;
+        }
+
+        .hero .highlight-box p {
+            font-size: 1.15rem;
+            line-height: 1.7;
+            opacity: 0.95;
+        }
+
+        .hero .highlight-box .stat {
+            font-size: 3.5rem;
+            font-weight: 900;
+            background: linear-gradient(135deg, #78ac19 0%, #a0d636 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+            display: inline-block;
+            margin: 10px 0;
+        }
+
+        /* Problem Section */
+        .problem-section {
+            padding: 60px 24px;
+            background: linear-gradient(180deg, var(--bg-light) 0%, var(--bg-section) 100%);
+            position: relative;
+        }
+
+        .section-title {
+            font-size: 3rem;
+            text-align: center;
+            margin-bottom: 20px;
+            background: linear-gradient(135deg, var(--primary-blue) 0%, var(--primary-blue-light) 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+            font-weight: 800;
+            letter-spacing: -0.03em;
+        }
+
+        .section-subtitle {
+            text-align: center;
+            font-size: 1.2rem;
+            color: var(--text-muted);
+            max-width: 700px;
+            margin: 0 auto 60px;
+            line-height: 1.7;
+        }
+
+        .problem-cards {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+            gap: 40px;
+            margin-bottom: 60px;
+            max-width: 1200px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+        .problem-card {
+            background: var(--bg-light);
+            padding: 45px;
+            border-radius: 24px;
+            box-shadow: var(--shadow-md);
+            border: 1px solid var(--border-color);
+            position: relative;
+            overflow: hidden;
+            transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+
+        .problem-card::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            height: 6px;
+            background: linear-gradient(90deg, var(--primary-blue) 0%, var(--primary-blue-light) 100%);
+            transform: scaleX(0);
+            transform-origin: left;
+            transition: transform 0.4s ease;
+        }
+
+        .problem-card:hover {
+            transform: translateY(-8px);
+            box-shadow: var(--shadow-xl);
+            border-color: var(--primary-blue);
+        }
+
+        .problem-card:hover::before {
+            transform: scaleX(1);
+        }
+
+        .problem-card .card-icon {
+            width: 70px;
+            height: 70px;
+            background: linear-gradient(135deg, var(--primary-blue) 0%, var(--primary-blue-light) 100%);
+            border-radius: 18px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 2rem;
+            margin-bottom: 25px;
+            box-shadow: 0 10px 30px rgba(9, 103, 183, 0.3);
+        }
+
+        .problem-card h3 {
+            color: var(--text-dark);
+            margin-bottom: 20px;
+            font-size: 1.6rem;
+            font-weight: 700;
+        }
+
+        .stat-large {
+            font-size: 4rem;
+            font-weight: 900;
+            background: linear-gradient(135deg, var(--primary-blue) 0%, var(--primary-blue-light) 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+            display: block;
+            margin: 25px 0;
+            line-height: 1;
+            letter-spacing: -0.03em;
+        }
+
+        .stat-label {
+            font-size: 1.1rem;
+            color: var(--text-muted);
+            font-weight: 600;
+            margin-bottom: 15px;
+            display: block;
+        }
+
+        .problem-card p {
+            color: var(--text-light);
+            line-height: 1.7;
+            font-size: 1.05rem;
+        }
+
+        /* Solution Section */
+        .solution-section {
+            padding: 60px 24px;
+            background: var(--bg-light);
+            position: relative;
+        }
+
+        .solution-intro {
+            max-width: 850px;
+            margin: 0 auto 70px;
+            text-align: center;
+            font-size: 1.25rem;
+            color: var(--text-light);
+            line-height: 1.8;
+        }
+
+        .solution-intro strong {
+            color: var(--primary-green);
+            font-weight: 700;
+        }
+
+        .bundle-visual {
+            max-width: 1000px;
+            margin: 0 auto 70px;
+            background: linear-gradient(135deg, #f8f9fa 0%, #ffffff 100%);
+            padding: 60px;
+            border-radius: 32px;
+            box-shadow: var(--shadow-xl);
+            border: 1px solid var(--border-color);
+            position: relative;
+        }
+
+        .bundle-visual::before {
+            content: '';
+            position: absolute;
+            top: -2px;
+            left: -2px;
+            right: -2px;
+            bottom: -2px;
+            background: linear-gradient(135deg, var(--primary-blue), var(--primary-green));
+            border-radius: 32px;
+            z-index: -1;
+            opacity: 0.1;
+        }
+
+        .bundle-visual h3 {
+            text-align: center;
+            background: linear-gradient(135deg, var(--primary-blue) 0%, var(--primary-green) 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+            font-size: 2.2rem;
+            margin-bottom: 50px;
+            font-weight: 800;
+        }
+
+        .bundle-components {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+            gap: 30px;
+            margin-bottom: 40px;
+        }
+
+        .component {
+            background: var(--bg-light);
+            padding: 35px;
+            border-radius: 20px;
+            text-align: center;
+            border: 2px solid var(--border-color);
+            transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .component::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: linear-gradient(135deg, var(--primary-blue) 0%, var(--primary-green) 100%);
+            opacity: 0;
+            transition: opacity 0.4s ease;
+        }
+
+        .component:hover {
+            transform: translateY(-10px) scale(1.02);
+            box-shadow: var(--shadow-lg);
+            border-color: transparent;
+        }
+
+        .component:hover::before {
+            opacity: 0.05;
+        }
+
+        .component-icon {
+            font-size: 3rem;
+            margin-bottom: 20px;
+            display: inline-block;
+            filter: grayscale(0);
+            transition: transform 0.4s ease;
+        }
+
+        .component:hover .component-icon {
+            transform: scale(1.1) rotate(5deg);
+        }
+
+        .component h4 {
+            color: var(--primary-blue);
+            margin-bottom: 15px;
+            font-size: 1.2rem;
+            font-weight: 700;
+        }
+
+        .component p {
+            font-size: 0.95rem;
+            color: var(--text-muted);
+            line-height: 1.6;
+        }
+
+        .equals-sign {
+            text-align: center;
+            font-size: 3rem;
+            font-weight: 900;
+            background: linear-gradient(135deg, var(--primary-green) 0%, var(--primary-green-light) 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+            margin: 40px 0;
+            animation: pulse 2s ease-in-out infinite;
+        }
+
+        .bundle-result {
+            background: linear-gradient(135deg, var(--primary-green) 0%, var(--primary-green-dark) 100%);
+            color: white;
+            padding: 45px;
+            border-radius: 24px;
+            text-align: center;
+            box-shadow: 0 20px 60px rgba(120, 172, 25, 0.4);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .bundle-result::before {
+            content: '';
+            position: absolute;
+            top: -50%;
+            left: -50%;
+            width: 200%;
+            height: 200%;
+            background: radial-gradient(circle, rgba(255, 255, 255, 0.1) 0%, transparent 70%);
+            animation: rotate 20s linear infinite;
+        }
+
+        @keyframes rotate {
+            from {
+                transform: rotate(0deg);
+            }
+            to {
+                transform: rotate(360deg);
+            }
+        }
+
+        .bundle-result > * {
+            position: relative;
+            z-index: 1;
+        }
+
+        .bundle-result .result-icon {
+            font-size: 3.5rem;
+            margin-bottom: 20px;
+            display: inline-block;
+        }
+
+        .bundle-result h4 {
+            font-size: 1.8rem;
+            margin-bottom: 20px;
+            font-weight: 800;
+        }
+
+        .bundle-result p {
+            font-size: 1.15rem;
+            opacity: 0.95;
+            line-height: 1.7;
+        }
+
+        /* Comparison Section */
+        .comparison-section {
+            padding: 60px 24px;
+            background: linear-gradient(180deg, var(--bg-light) 0%, var(--bg-section) 100%);
+        }
+
+        .comparison-table {
+            max-width: 1100px;
+            margin: 0 auto;
+            overflow-x: auto;
+            border-radius: 24px;
+            box-shadow: var(--shadow-xl);
+        }
+
+        table {
+            width: 100%;
+            border-collapse: separate;
+            border-spacing: 0;
+            background: var(--bg-light);
+            border-radius: 24px;
+            overflow: hidden;
+        }
+
+        thead {
+            background: linear-gradient(135deg, var(--primary-blue) 0%, var(--primary-blue-dark) 100%);
+            color: white;
+        }
+
+        th {
+            padding: 28px 24px;
+            text-align: left;
+            font-weight: 700;
+            font-size: 1.05rem;
+            letter-spacing: -0.01em;
+            position: relative;
+        }
+
+        th:not(:last-child)::after {
+            content: '';
+            position: absolute;
+            right: 0;
+            top: 25%;
+            height: 50%;
+            width: 1px;
+            background: rgba(255, 255, 255, 0.2);
+        }
+
+        td {
+            padding: 24px;
+            border-bottom: 1px solid var(--border-color);
+            font-size: 1.05rem;
+            transition: background 0.3s ease;
+        }
+
+        tr:last-child td {
+            border-bottom: none;
+        }
+
+        tbody tr {
+            transition: all 0.3s ease;
+        }
+
+        tbody tr:hover {
+            background: var(--bg-section);
+        }
+
+        tbody tr:hover td {
+            border-bottom-color: transparent;
+        }
+
+        tbody tr:hover + tr td {
+            border-top: 1px solid var(--border-color);
+        }
+
+        .highlight-row {
+            background: linear-gradient(90deg, rgba(120, 172, 25, 0.08) 0%, rgba(120, 172, 25, 0.03) 100%);
+            font-weight: 700;
+        }
+
+        .highlight-row td {
+            padding: 32px 24px;
+            font-size: 1.15rem;
+        }
+
+        .winner-badge {
+            background: linear-gradient(135deg, var(--primary-green) 0%, var(--primary-green-light) 100%);
+            color: white;
+            padding: 6px 16px;
+            border-radius: 100px;
+            font-size: 0.8rem;
+            font-weight: 700;
+            display: inline-block;
+            margin-left: 12px;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+            box-shadow: 0 4px 12px rgba(120, 172, 25, 0.4);
+        }
+
+        .table-note {
+            text-align: center;
+            margin-top: 30px;
+            color: var(--text-muted);
+            font-style: italic;
+            font-size: 1rem;
+        }
+
+        /* Premium Examples */
+        .premium-section {
+            padding: 60px 24px;
+            background: var(--bg-light);
+        }
+
+        .premium-intro {
+            text-align: center;
+            margin-bottom: 60px;
+            max-width: 800px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+        .premium-intro p {
+            color: var(--text-muted);
+            font-size: 1.2rem;
+            line-height: 1.7;
+        }
+
+        .state-examples {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(340px, 1fr));
+            gap: 35px;
+            margin-bottom: 60px;
+            max-width: 1200px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+        .state-card {
+            background: var(--bg-light);
+            padding: 40px;
+            border-radius: 24px;
+            box-shadow: var(--shadow-lg);
+            border: 1px solid var(--border-color);
+            transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .state-card::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            height: 6px;
+            background: linear-gradient(90deg, var(--primary-green) 0%, var(--primary-green-light) 100%);
+        }
+
+        .state-card:hover {
+            transform: translateY(-8px);
+            box-shadow: var(--shadow-xl);
+            border-color: var(--primary-green);
+        }
+
+        .state-card h3 {
+            color: var(--text-dark);
+            margin-bottom: 30px;
+            font-size: 1.5rem;
+            font-weight: 800;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .pricing-row {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 16px 0;
+            border-bottom: 1px solid var(--border-color);
+            transition: all 0.3s ease;
+        }
+
+        .pricing-row:hover {
+            padding-left: 8px;
+        }
+
+        .pricing-row:last-child {
+            border-bottom: none;
+            margin-top: 20px;
+            padding-top: 25px;
+            border-top: 3px solid var(--primary-green);
+            font-weight: 800;
+            background: linear-gradient(90deg, rgba(120, 172, 25, 0.08) 0%, transparent 100%);
+            padding: 20px 12px;
+            margin-left: -12px;
+            margin-right: -12px;
+            border-radius: 12px;
+        }
+
+        .pricing-label {
+            font-weight: 600;
+            color: var(--text-dark);
+            font-size: 0.95rem;
+        }
+
+        .pricing-amount {
+            font-weight: 800;
+            background: linear-gradient(135deg, var(--primary-blue) 0%, var(--primary-blue-light) 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+            font-size: 1.1rem;
+        }
+
+        .pricing-row:last-child .pricing-amount {
+            background: linear-gradient(135deg, var(--primary-green) 0%, var(--primary-green-light) 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+            font-size: 1.4rem;
+        }
+
+        .state-card .comparison-note {
+            margin-top: 20px;
+            padding-top: 20px;
+            border-top: 1px solid var(--border-color);
+            font-size: 0.9rem;
+            color: var(--text-muted);
+            font-style: italic;
+        }
+
+        /* CTA Section */
+        .cta-section {
+            padding: 60px 24px;
+            background: linear-gradient(135deg, var(--primary-green) 0%, var(--primary-green-dark) 100%);
+            color: white;
+            text-align: center;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .cta-section::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background:
+                radial-gradient(circle at 20% 50%, rgba(255, 255, 255, 0.1) 0%, transparent 50%),
+                radial-gradient(circle at 80% 80%, rgba(9, 103, 183, 0.15) 0%, transparent 50%),
+                radial-gradient(circle at 40% 20%, rgba(255, 255, 255, 0.08) 0%, transparent 40%);
+            pointer-events: none;
+        }
+
+        .cta-section > * {
+            position: relative;
+            z-index: 1;
+        }
+
+        .cta-section h2 {
+            font-size: 3.2rem;
+            margin-bottom: 25px;
+            font-weight: 800;
+            letter-spacing: -0.03em;
+        }
+
+        .cta-section > p {
+            font-size: 1.3rem;
+            margin-bottom: 60px;
+            opacity: 0.95;
+            max-width: 700px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+        .cta-options {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(380px, 1fr));
+            gap: 40px;
+            max-width: 1100px;
+            margin: 0 auto;
+        }
+
+        .cta-card {
+            background: rgba(255, 255, 255, 0.95);
+            backdrop-filter: blur(20px) saturate(180%);
+            padding: 50px;
+            border-radius: 28px;
+            border: 2px solid rgba(255, 255, 255, 0.4);
+            transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+            position: relative;
+            overflow: hidden;
+            box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3);
+        }
+
+        .cta-card::before {
+            content: '';
+            position: absolute;
+            top: -50%;
+            left: -50%;
+            width: 200%;
+            height: 200%;
+            background: radial-gradient(circle, rgba(120, 172, 25, 0.05) 0%, transparent 70%);
+            opacity: 0;
+            transition: opacity 0.4s ease;
+        }
+
+        .cta-card:hover {
+            transform: translateY(-12px) scale(1.02);
+            background: rgba(255, 255, 255, 1);
+            border-color: rgba(255, 255, 255, 0.6);
+            box-shadow: 0 30px 80px rgba(0, 0, 0, 0.4);
+        }
+
+        .cta-card:hover::before {
+            opacity: 1;
+        }
+
+        .cta-card > * {
+            position: relative;
+            z-index: 1;
+        }
+
+        .cta-card-icon {
+            font-size: 4rem;
+            margin-bottom: 25px;
+            display: inline-block;
+            filter: drop-shadow(0 10px 20px rgba(0, 0, 0, 0.15));
+        }
+
+        .cta-card h3 {
+            font-size: 2rem;
+            margin-bottom: 20px;
+            font-weight: 800;
+            color: var(--text-dark);
+        }
+
+        .cta-card > p {
+            font-size: 1.05rem;
+            margin-bottom: 30px;
+            color: var(--text-light);
+            line-height: 1.6;
+        }
+
+        .pros-cons {
+            text-align: left;
+            margin-bottom: 35px;
+            font-size: 0.95rem;
+            background: linear-gradient(135deg, #f8f9fa 0%, #f0f1f3 100%);
+            padding: 25px;
+            border-radius: 16px;
+            border: 1px solid var(--border-color);
+        }
+
+        .pros-cons h4 {
+            font-size: 1.05rem;
+            margin-bottom: 15px;
+            margin-top: 0;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+            font-size: 0.85rem;
+            color: var(--text-dark);
+        }
+
+        .pros-cons h4:not(:first-child) {
+            margin-top: 20px;
+        }
+
+        .pros-cons ul {
+            list-style: none;
+            padding-left: 0;
+        }
+
+        .pros-cons li {
+            margin-bottom: 12px;
+            padding-left: 32px;
+            position: relative;
+            line-height: 1.5;
+            color: var(--text-dark);
+        }
+
+        .pros-cons li:before {
+            position: absolute;
+            left: 0;
+            width: 24px;
+            height: 24px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            border-radius: 50%;
+            font-weight: 900;
+            font-size: 0.9rem;
+        }
+
+        .pros-cons .pros li:before {
+            content: "✓";
+            background: rgba(34, 197, 94, 0.15);
+            color: #16a34a;
+        }
+
+        .pros-cons .cons li:before {
+            content: "−";
+            background: rgba(239, 68, 68, 0.15);
+            color: #dc2626;
+            font-size: 1.2rem;
+        }
+
+        .cta-button {
+            display: inline-block;
+            padding: 20px 45px;
+            background: var(--primary-green);
+            color: white !important;
+            text-decoration: none;
+            border-radius: 100px;
+            font-weight: 800;
+            font-size: 1.1rem;
+            transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+            box-shadow: 0 10px 30px rgba(120, 172, 25, 0.4);
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+            position: relative;
+            overflow: hidden;
+            border: none;
+        }
+
+        .cta-button::before {
+            content: '';
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            width: 0;
+            height: 0;
+            border-radius: 50%;
+            background: rgba(255, 255, 255, 0.2);
+            transform: translate(-50%, -50%);
+            transition: width 0.6s, height 0.6s;
+        }
+
+        .cta-button:hover {
+            transform: scale(1.08);
+            box-shadow: 0 15px 40px rgba(120, 172, 25, 0.5);
+            background: var(--primary-green-dark);
+        }
+
+        .cta-button:hover::before {
+            width: 300px;
+            height: 300px;
+        }
+
+        .cta-button.secondary {
+            background: var(--primary-blue);
+            box-shadow: 0 10px 30px rgba(9, 103, 183, 0.4);
+        }
+
+        .cta-button.secondary:hover {
+            box-shadow: 0 15px 40px rgba(9, 103, 183, 0.5);
+            background: var(--primary-blue-dark);
+        }
+
+        .cta-footer {
+            margin-top: 50px;
+            font-size: 1.05rem;
+            opacity: 0.9;
+        }
+
+        .cta-footer a {
+            color: white;
+            text-decoration: underline;
+            font-weight: 700;
+            transition: opacity 0.3s ease;
+        }
+
+        .cta-footer a:hover {
+            opacity: 0.8;
+        }
+
+        /* FAQ Section */
+        .faq-section {
+            padding: 60px 24px;
+            background: linear-gradient(180deg, var(--bg-section) 0%, var(--bg-light) 100%);
+        }
+
+        .faq-container {
+            max-width: 950px;
+            margin: 0 auto;
+        }
+
+        .faq-item {
+            background: var(--bg-light);
+            padding: 40px;
+            margin-bottom: 25px;
+            border-radius: 20px;
+            box-shadow: var(--shadow-md);
+            border: 1px solid var(--border-color);
+            transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .faq-item::before {
+            content: '';
+            position: absolute;
+            left: 0;
+            top: 0;
+            bottom: 0;
+            width: 6px;
+            background: linear-gradient(180deg, var(--primary-green) 0%, var(--primary-green-light) 100%);
+            transform: scaleY(0);
+            transition: transform 0.4s ease;
+        }
+
+        .faq-item:hover {
+            transform: translateX(8px);
+            box-shadow: var(--shadow-lg);
+            border-color: var(--primary-green);
+        }
+
+        .faq-item:hover::before {
+            transform: scaleY(1);
+        }
+
+        .faq-item h3 {
+            color: var(--primary-blue);
+            margin-bottom: 20px;
+            font-size: 1.4rem;
+            font-weight: 700;
+            line-height: 1.4;
+            display: flex;
+            align-items: flex-start;
+            gap: 15px;
+        }
+
+        .faq-item h3::before {
+            content: 'Q';
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            width: 36px;
+            height: 36px;
+            background: linear-gradient(135deg, var(--primary-blue) 0%, var(--primary-blue-light) 100%);
+            color: white;
+            border-radius: 10px;
+            font-weight: 800;
+            font-size: 1.1rem;
+            flex-shrink: 0;
+            box-shadow: 0 6px 15px rgba(9, 103, 183, 0.3);
+        }
+
+        .faq-item p {
+            color: var(--text-light);
+            line-height: 1.8;
+            font-size: 1.05rem;
+            margin-left: 51px;
+        }
+
+        .faq-item p strong {
+            color: var(--text-dark);
+            font-weight: 700;
+        }
+
+        /* Footer */
+        footer {
+            background: linear-gradient(135deg, #1a1a1a 0%, #0f0f0f 100%);
+            color: white;
+            padding: 60px 24px 30px;
+            position: relative;
+            overflow: hidden;
+        }
+
+        footer::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            height: 2px;
+            background: linear-gradient(90deg, var(--primary-blue), var(--primary-green), var(--primary-blue));
+        }
+
+        .footer-content {
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .footer-main {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 50px;
+            margin-bottom: 50px;
+            text-align: center;
+        }
+
+        @media (min-width: 768px) {
+            .footer-main {
+                text-align: left;
+            }
+        }
+
+        .footer-brand h4 {
+            font-size: 1.8rem;
+            margin-bottom: 10px;
+            font-weight: 800;
+            background: linear-gradient(135deg, var(--primary-blue) 0%, var(--primary-green) 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+
+        .footer-brand p {
+            font-style: italic;
+            opacity: 0.7;
+            margin-bottom: 20px;
+        }
+
+        .footer-contact h4 {
+            font-size: 1.2rem;
+            margin-bottom: 20px;
+            font-weight: 700;
+            color: white;
+        }
+
+        .footer-contact-item {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            margin-bottom: 15px;
+            opacity: 0.85;
+            transition: all 0.3s ease;
+        }
+
+        @media (max-width: 767px) {
+            .footer-contact-item {
+                justify-content: center;
+            }
+        }
+
+        .footer-contact-item:hover {
+            opacity: 1;
+            transform: translateX(5px);
+        }
+
+        .footer-contact-item a {
+            color: white;
+            text-decoration: none;
+            transition: color 0.3s ease;
+            font-size: 1.05rem;
+        }
+
+        .footer-contact-item a:hover {
+            color: var(--primary-green);
+        }
+
+        .footer-contact-icon {
+            width: 24px;
+            text-align: center;
+            font-size: 1.2rem;
+        }
+
+        .footer-bottom {
+            border-top: 1px solid rgba(255, 255, 255, 0.1);
+            padding-top: 30px;
+            text-align: center;
+        }
+
+        .footer-bottom p {
+            font-size: 0.9rem;
+            opacity: 0.6;
+            line-height: 1.6;
+            margin: 10px 0;
+        }
+
+        /* Responsive Design */
+        @media (max-width: 1024px) {
+            .hero h1 {
+                font-size: 2.8rem;
+            }
+
+            .section-title {
+                font-size: 2.5rem;
+            }
+        }
+
+        @media (max-width: 768px) {
+            .hero {
+                padding: 70px 20px 90px;
+            }
+
+            .hero h1 {
+                font-size: 2.2rem;
+            }
+
+            .hero .subtitle {
+                font-size: 1.15rem;
+            }
+
+            .hero .highlight-box {
+                padding: 35px 25px;
+            }
+
+            .section-title {
+                font-size: 2rem;
+            }
+
+            .stat-large {
+                font-size: 3rem;
+            }
+
+            .cta-section h2 {
+                font-size: 2.2rem;
+            }
+
+            .header-content {
+                text-align: center;
+                justify-content: center;
+            }
+
+            .logo-section {
+                align-items: center;
+            }
+
+            .header-contact {
+                align-items: center;
+                width: 100%;
+            }
+
+            .header-cta-button {
+                margin-top: 10px;
+                font-size: 0.85rem;
+                padding: 10px 24px;
+            }
+
+            table {
+                font-size: 0.9rem;
+            }
+
+            th, td {
+                padding: 16px 12px;
+            }
+
+            .problem-section,
+            .solution-section,
+            .comparison-section,
+            .premium-section,
+            .cta-section,
+            .faq-section {
+                padding: 40px 20px;
+            }
+
+            .bundle-visual {
+                padding: 35px 25px;
+            }
+
+            .problem-cards,
+            .state-examples,
+            .cta-options {
+                grid-template-columns: 1fr;
+            }
+
+            .cta-card {
+                padding: 35px;
+            }
+        }
+
+        @media (max-width: 480px) {
+            .hero h1 {
+                font-size: 1.8rem;
+            }
+
+            .section-title {
+                font-size: 1.7rem;
+            }
+
+            .stat-large {
+                font-size: 2.5rem;
+            }
+
+            .bundle-visual h3 {
+                font-size: 1.6rem;
+            }
+
+            .phone {
+                font-size: 1.2rem;
+            }
+
+            .cta-button {
+                padding: 16px 32px;
+                font-size: 1rem;
+            }
+        }
+
+        /* Accessibility */
+        @media (prefers-reduced-motion: reduce) {
+            *,
+            *::before,
+            *::after {
+                animation-duration: 0.01ms !important;
+                animation-iteration-count: 1 !important;
+                transition-duration: 0.01ms !important;
+                scroll-behavior: auto !important;
+            }
+        }
+
+        /* Focus states for accessibility */
+        a:focus,
+        button:focus {
+            outline: 3px solid var(--primary-green);
+            outline-offset: 3px;
+        }
+
+        /* Smooth scrolling for anchor links */
+        html {
+            scroll-padding-top: 100px;
+        }
+
+        /* Print styles */
+        @media print {
+            header {
+                position: static;
+            }
+
+            .hero::after,
+            .hero::before {
+                display: none;
+            }
+
+            .cta-button {
+                border: 2px solid var(--primary-blue);
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <div class="container">
+            <div class="header-content">
+                <div class="logo-section">
+                    <div class="logo">Giardini Medicare</div>
+                    <div class="tagline">Your transition to Medicare team</div>
+                </div>
+                <div class="header-contact">
+                    <a href="tel:248-871-7756" class="phone">
+                        <span>📞</span>
+                        <span>(248) 871-7756</span>
+                    </a>
+                    <a href="#cta" class="header-cta-button">Build Your Bundle</a>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-content">
+            <h1>Stop Overpaying for Medicare<br>Coverage <span class="highlight">Every Year</span></h1>
+            <p class="subtitle">Discover the smarter bundling strategy that saves you money today AND protects you from massive rate increases tomorrow</p>
+
+            <div class="highlight-box">
+                <div class="icon">⚠️</div>
+                <h2>Here's the Problem:</h2>
+                <p>While everyone's focused on finding the lowest premium today, they're missing the bigger picture. Traditional Plan G has increased by an average of <span class="stat">9%</span> every year for the past few years. That "affordable" $150/month premium becomes $240 in just 5 years if this trend continues.</p>
+            </div>
+
+            <div style="text-align: center; margin-top: 40px;">
+                <a href="#solution" style="display: inline-block; padding: 18px 40px; background: white; color: var(--primary-blue); text-decoration: none; border-radius: 100px; font-weight: 700; font-size: 1.05rem; transition: all 0.3s ease; box-shadow: 0 8px 25px rgba(0, 0, 0, 0.15); border: 2px solid white;">
+                    See How The Bundle Works ↓
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Problem Section -->
+    <section class="problem-section">
+        <div class="container">
+            <h2 class="section-title">The Rate Increase Reality Nobody Talks About</h2>
+            <p class="section-subtitle">Based on recent historical data, these aren't just numbers. They're your retirement savings being eaten away year after year</p>
+
+            <div class="problem-cards">
+                <div class="problem-card">
+                    <div class="card-icon">📈</div>
+                    <h3>Plan G Historical Average</h3>
+                    <span class="stat-large">9%</span>
+                    <span class="stat-label">annual increase (past few years)</span>
+                    <p>Based on comprehensive Telos Actuarial data analysis, traditional Plan G premiums have been rising by an average of 9% per year, and there's no sign of slowing down. <strong>This applies to your ENTIRE premium.</strong></p>
+                </div>
+
+                <div class="problem-card">
+                    <div class="card-icon">📊</div>
+                    <h3>Plan N Historical Average</h3>
+                    <span class="stat-large">7.5%</span>
+                    <span class="stat-label">annual increase (past few years)</span>
+                    <p>Even the "more affordable" Plan N isn't immune. These average increases compound year after year, making your retirement budget unpredictable. <strong>This applies to your ENTIRE premium.</strong></p>
+                </div>
+
+                <div class="problem-card">
+                    <div class="card-icon">💸</div>
+                    <h3>10-Year Projected Impact</h3>
+                    <span class="stat-large">+138%</span>
+                    <span class="stat-label">total increase</span>
+                    <p>If historical trends continue at 9% annual increases, your Plan G premium more than doubles in 10 years. A $150 premium becomes $357/month. Can your fixed income handle that?</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Solution Section -->
+    <section id="solution" class="solution-section">
+        <div class="container">
+            <h2 class="section-title">Introducing: The High Deductible G Bundle Strategy</h2>
+
+            <p class="solution-intro">What if you could have comprehensive coverage where most of your premium stays stable year after year? That's the genius of the HDG Bundle: While Plan G applies 9% increases to your <strong>entire</strong> premium, the HDG Bundle only sees 3% increases on the <strong>small HDG portion</strong> (typically $40-65/month), while the ancillary coverage (typically $70-80/month) is issue-age rated and rarely increases. Same total premium today, dramatically lower increases tomorrow.</p>
+
+            <!-- Compact Side-by-Side Comparison -->
+            <div style="max-width: 900px; margin: 0 auto 60px;">
+                <div style="background: linear-gradient(135deg, #eff6ff 0%, #dbeafe 100%); padding: 40px; border-radius: 24px; border: 2px solid #93c5fd; box-shadow: var(--shadow-lg);">
+                    <h3 style="text-align: center; color: var(--primary-blue); font-size: 1.6rem; margin-bottom: 30px; font-weight: 800;">🔑 The Key Difference</h3>
+
+                    <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 25px;">
+                        <!-- Plan G -->
+                        <div style="background: white; padding: 25px; border-radius: 16px; border: 2px solid #fee2e2;">
+                            <div style="font-weight: 700; color: #dc2626; margin-bottom: 15px; font-size: 1.1rem;">❌ Plan G</div>
+                            <div style="font-size: 2rem; font-weight: 900; color: var(--primary-blue); margin-bottom: 8px;">$138/mo</div>
+                            <div style="background: #fee2e2; padding: 15px; border-radius: 12px; margin-top: 15px;">
+                                <div style="font-size: 0.85rem; color: #991b1b; font-weight: 700; margin-bottom: 5px;">Annual Increase:</div>
+                                <div style="font-size: 1.4rem; font-weight: 800; color: #dc2626;">9% on ENTIRE $138</div>
+                                <div style="font-size: 0.9rem; color: #7f1d1d; margin-top: 8px;">= +$12.42/month Year 1</div>
+                            </div>
+                        </div>
+
+                        <!-- HDG Bundle -->
+                        <div style="background: white; padding: 25px; border-radius: 16px; border: 3px solid var(--primary-green);">
+                            <div style="font-weight: 700; color: var(--primary-green); margin-bottom: 15px; font-size: 1.1rem;">✅ HDG Bundle</div>
+                            <div style="font-size: 1.3rem; font-weight: 700; color: var(--text-muted); margin-bottom: 3px;">$43 HDG + $77 ancillary</div>
+                            <div style="font-size: 2rem; font-weight: 900; color: var(--primary-blue); margin-bottom: 8px;">$120/mo</div>
+                            <div style="background: linear-gradient(135deg, var(--primary-green) 0%, var(--primary-green-dark) 100%); padding: 15px; border-radius: 12px; margin-top: 15px; color: white;">
+                                <div style="font-size: 0.85rem; font-weight: 700; margin-bottom: 5px; opacity: 0.95;">Typical Annual Increase:</div>
+                                <div style="font-size: 1.4rem; font-weight: 800;">3% on ONLY $43 HDG</div>
+                                <div style="font-size: 0.9rem; margin-top: 8px; opacity: 0.95;">= +$1.29/month Year 1</div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div style="text-align: center; margin-top: 25px; padding: 20px; background: rgba(255, 255, 255, 0.7); border-radius: 12px;">
+                        <div style="font-size: 1.15rem; font-weight: 700; color: var(--text-dark);">
+                            <span style="color: var(--primary-green);">$11.13 less</span> in Year 1 increases, and the gap widens every year!
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="bundle-visual">
+                <h3>How The Bundle Works</h3>
+
+                <div class="bundle-components">
+                    <div class="component">
+                        <div class="component-icon">🛡️</div>
+                        <h4>High Deductible Plan G</h4>
+                        <p>Core Medicare coverage with a $2,950 annual deductible (2026)</p>
+                        <div style="margin-top: 15px; padding: 12px; background: rgba(120, 172, 25, 0.1); border-radius: 8px; font-size: 0.9rem; color: var(--primary-green); font-weight: 700;">
+                            ✓ 3% avg. increases apply here
+                        </div>
+                    </div>
+
+                    <div class="component">
+                        <div class="component-icon">❤️</div>
+                        <h4>Cancer + Heart Attack/Stroke Coverage</h4>
+                        <p>$10,000 lump sum benefit when you need it most</p>
+                        <div style="margin-top: 15px; padding: 12px; background: rgba(34, 197, 94, 0.1); border-radius: 8px; font-size: 0.9rem; color: #16a34a; font-weight: 700;">
+                            ✓ Issue-age (rare increases)
+                        </div>
+                    </div>
+
+                    <div class="component">
+                        <div class="component-icon">🏥</div>
+                        <h4>Hospital Indemnity Insurance</h4>
+                        <p>$350/day for up to 6 days of hospitalization</p>
+                        <div style="margin-top: 15px; padding: 12px; background: rgba(34, 197, 94, 0.1); border-radius: 8px; font-size: 0.9rem; color: #16a34a; font-weight: 700;">
+                            ✓ Issue-age (rare increases)
+                        </div>
+                    </div>
+                </div>
+
+                <div class="bundle-result">
+                    <div class="result-icon">✨</div>
+                    <h4>Comprehensive Protection with Predictable Costs</h4>
+                    <p>Pay similar premiums to Plan G today, but with WAY lower future rate increases. Here's why: Only the small HDG portion (typically $40-65/month) sees the 3% average increase, while the ancillary coverage (typically $70-80/month) is issue-age rated and rarely increases. You're covered for the big stuff—cancer, heart attack, stroke, and hospital stays—without the massive rate increase problem.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Comparison Section -->
+    <section class="comparison-section">
+        <div class="container">
+            <h2 class="section-title">See The Savings Over Time</h2>
+            <p class="section-subtitle">With Plan G/N, the entire premium increases. With the HDG Bundle, only the small HDG portion increases. That's the difference!</p>
+
+            <div class="comparison-table">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Year</th>
+                            <th>Plan G<br><span style="font-weight: 400; font-size: 0.85rem; opacity: 0.8;">(9% applies to full premium)</span></th>
+                            <th>Plan N<br><span style="font-weight: 400; font-size: 0.85rem; opacity: 0.8;">(7.5% applies to full premium)</span></th>
+                            <th>HDG Bundle <span class="winner-badge">Best Value</span><br><span style="font-weight: 400; font-size: 0.85rem; opacity: 0.8;">(3% applies to $43 HDG only)</span></th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td><strong>Year 1</strong></td>
+                            <td>$138/month<br><span style="font-size: 0.85rem; color: var(--text-muted);">Full premium</span></td>
+                            <td>$105/month<br><span style="font-size: 0.85rem; color: var(--text-muted);">Full premium</span></td>
+                            <td>$120/month<br><span style="font-size: 0.85rem; color: var(--text-muted);">$43 HDG + $77 ancillary</span></td>
+                        </tr>
+                        <tr>
+                            <td><strong>Year 3</strong></td>
+                            <td>$164/month<br><span style="font-size: 0.85rem; color: #dc2626;">+$26 total increase</span></td>
+                            <td>$122/month<br><span style="font-size: 0.85rem; color: #dc2626;">+$17 total increase</span></td>
+                            <td>$127/month<br><span style="font-size: 0.85rem; color: #16a34a;">+$7 total increase</span></td>
+                        </tr>
+                        <tr>
+                            <td><strong>Year 5</strong></td>
+                            <td>$195/month<br><span style="font-size: 0.85rem; color: #dc2626;">+$57 total increase</span></td>
+                            <td>$142/month<br><span style="font-size: 0.85rem; color: #dc2626;">+$37 total increase</span></td>
+                            <td>$135/month<br><span style="font-size: 0.85rem; color: #16a34a;">+$15 total increase</span></td>
+                        </tr>
+                        <tr>
+                            <td><strong>Year 10</strong></td>
+                            <td>$327/month<br><span style="font-size: 0.85rem; color: #dc2626;">+$189 total increase</span></td>
+                            <td>$217/month<br><span style="font-size: 0.85rem; color: #dc2626;">+$112 total increase</span></td>
+                            <td>$161/month<br><span style="font-size: 0.85rem; color: #16a34a;">+$41 total increase</span></td>
+                        </tr>
+                        <tr class="highlight-row">
+                            <td><strong>Total 10-Year Savings</strong></td>
+                            <td>-</td>
+                            <td>$11,880 vs Plan G</td>
+                            <td>$19,920 vs Plan G 🎉</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <p class="table-note">*Projections based on Michigan (48154) rates for age 65 and historical average rate increases from the past few years. <strong>Key assumption:</strong> HDG Bundle shows 3% increases on the HDG portion only ($43/month), while ancillary coverage remains stable as issue-age rated products. Plan G/N increases apply to the full premium. Future rate increases are not guaranteed and may vary by state, age, and carrier.</p>
+
+            <div style="text-align: center; margin-top: 50px;">
+                <a href="#cta" style="display: inline-block; padding: 22px 50px; background: linear-gradient(135deg, var(--primary-green) 0%, var(--primary-green-dark) 100%); color: white; text-decoration: none; border-radius: 100px; font-weight: 800; font-size: 1.2rem; transition: all 0.3s ease; box-shadow: 0 12px 35px rgba(120, 172, 25, 0.4); text-transform: uppercase; letter-spacing: 0.5px;">
+                    Get Your Custom Quote →
+                </a>
+                <p style="margin-top: 15px; font-size: 0.95rem; color: var(--text-muted);">See your exact rates in your state • No obligation</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Premium Examples -->
+    <section class="premium-section">
+        <div class="container">
+            <h2 class="section-title">Real Examples From Real States</h2>
+            <div class="premium-intro">
+                <p>Here's what the HDG Bundle looks like in different areas (age 65 examples).</p>
+            </div>
+
+            <div class="state-examples">
+                <div class="state-card">
+                    <h3>📍 Michigan - Zip Code 48154</h3>
+                    <div class="pricing-row">
+                        <span class="pricing-label">High Deductible Plan G</span>
+                        <span class="pricing-amount">$43/mo</span>
+                    </div>
+                    <div class="pricing-row">
+                        <span class="pricing-label">Cancer Insurance</span>
+                        <span class="pricing-amount">$27/mo</span>
+                    </div>
+                    <div class="pricing-row">
+                        <span class="pricing-label">Heart Attack/Stroke</span>
+                        <span class="pricing-amount">$28/mo</span>
+                    </div>
+                    <div class="pricing-row">
+                        <span class="pricing-label">Hospital Indemnity</span>
+                        <span class="pricing-amount">$22/mo</span>
+                    </div>
+                    <div class="pricing-row">
+                        <span class="pricing-label">TOTAL BUNDLE</span>
+                        <span class="pricing-amount">$120/mo</span>
+                    </div>
+                    <p class="comparison-note">vs. Plan G at $138/mo (9% on full amount) | Plan N at $105/mo (7.5% on full amount)</p>
+                </div>
+
+                <div class="state-card">
+                    <h3>📍 Florida - Zip Code 32789</h3>
+                    <div class="pricing-row">
+                        <span class="pricing-label">High Deductible Plan G</span>
+                        <span class="pricing-amount">$65/mo</span>
+                    </div>
+                    <div class="pricing-row">
+                        <span class="pricing-label">Cancer Insurance</span>
+                        <span class="pricing-amount">$20/mo</span>
+                    </div>
+                    <div class="pricing-row">
+                        <span class="pricing-label">Heart Attack/Stroke</span>
+                        <span class="pricing-amount">$23/mo</span>
+                    </div>
+                    <div class="pricing-row">
+                        <span class="pricing-label">Hospital Indemnity</span>
+                        <span class="pricing-amount">$27/mo</span>
+                    </div>
+                    <div class="pricing-row">
+                        <span class="pricing-label">TOTAL BUNDLE</span>
+                        <span class="pricing-amount">$135/mo</span>
+                    </div>
+                    <p class="comparison-note">vs. Plan G at $208/mo | Plan N at $152/mo</p>
+                </div>
+
+                <div class="state-card">
+                    <h3>📍 Colorado - Zip Code 80137</h3>
+                    <div class="pricing-row">
+                        <span class="pricing-label">High Deductible Plan G</span>
+                        <span class="pricing-amount">$48/mo</span>
+                    </div>
+                    <div class="pricing-row">
+                        <span class="pricing-label">Cancer Insurance</span>
+                        <span class="pricing-amount">$21/mo</span>
+                    </div>
+                    <div class="pricing-row">
+                        <span class="pricing-label">Heart Attack/Stroke</span>
+                        <span class="pricing-amount">$22/mo</span>
+                    </div>
+                    <div class="pricing-row">
+                        <span class="pricing-label">Hospital Indemnity</span>
+                        <span class="pricing-amount">$20/mo</span>
+                    </div>
+                    <div class="pricing-row">
+                        <span class="pricing-label">TOTAL BUNDLE</span>
+                        <span class="pricing-amount">$111/mo</span>
+                    </div>
+                    <p class="comparison-note">vs. Plan G at $151/mo | Plan N at $108/mo</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section id="cta" class="cta-section">
+        <div class="container">
+            <h2>Ready to Build Your Bundle?</h2>
+            <p style="font-size: 1.15rem; color: rgba(255, 255, 255, 0.95); margin-bottom: 10px;">You have two ways to get started. Choose what works best for you</p>
+            <p style="font-size: 0.95rem; color: rgba(255, 255, 255, 0.9); margin-bottom: 40px;">💡 Tip: The sooner you lock in your rates, the sooner you start benefiting from lower premium increases</p>
+
+            <div class="cta-options">
+                <div class="cta-card">
+                    <div class="cta-card-icon">🔧</div>
+                    <h3>DIY Option</h3>
+                    <p>Build your own bundle using our online tools and Medicare.gov</p>
+
+                    <div class="pros-cons">
+                        <h4>Pros:</h4>
+                        <ul class="pros">
+                            <li>Complete control over your research</li>
+                            <li>No pressure, work at your own pace</li>
+                            <li>Learn about all your options in detail</li>
+                            <li>No personal information required to explore</li>
+                        </ul>
+
+                        <h4>Cons:</h4>
+                        <ul class="cons">
+                            <li>Requires visiting multiple websites</li>
+                            <li>More time-intensive research process</li>
+                            <li>You'll need to compare carriers yourself</li>
+                            <li>May miss carrier-specific nuances</li>
+                        </ul>
+                    </div>
+
+                    <a href="https://www.medicare.gov/medigap-supplemental-insurance-plans" class="cta-button" target="_blank" rel="noopener noreferrer">Start Your Research</a>
+                </div>
+
+                <div class="cta-card">
+                    <div class="cta-card-icon">✨</div>
+                    <h3>Full-Service Option</h3>
+                    <p>Let our experts build a custom bundle quote for you</p>
+
+                    <div class="pros-cons">
+                        <h4>Pros:</h4>
+                        <ul class="pros">
+                            <li>Expert guidance from Medicare specialists</li>
+                            <li>We do all the carrier comparisons for you</li>
+                            <li>Get a complete quote in one document</li>
+                            <li>Personalized recommendations for your situation</li>
+                            <li>Answer all your questions on a call</li>
+                        </ul>
+
+                        <h4>Cons:</h4>
+                        <ul class="cons">
+                            <li>Requires submitting your contact information</li>
+                            <li>You'll receive a follow-up call from us</li>
+                        </ul>
+                    </div>
+
+                    <a href="https://gmedicareteam.com/contact" class="cta-button secondary">Get Your Custom Quote</a>
+                </div>
+            </div>
+
+            <p class="cta-footer">Either way, we're here to help! Call us at <a href="tel:248-871-7756">(248) 871-7756</a> with any questions.</p>
+
+            <div style="text-align: center; margin-top: 40px; padding-top: 30px; border-top: 1px solid rgba(255, 255, 255, 0.2);">
+                <p style="font-size: 0.9rem; color: rgba(255, 255, 255, 0.85); margin-bottom: 12px;">Licensed Medicare insurance agents serving clients in 24 states</p>
+                <p style="font-size: 0.85rem; color: rgba(255, 255, 255, 0.8);">🔒 Your information is never sold or shared • No obligation quotes</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section class="faq-section">
+        <div class="container">
+            <h2 class="section-title">Your Questions, Answered</h2>
+
+            <div class="faq-container">
+                <div class="faq-item">
+                    <h3>Why don't more people talk about this strategy?</h3>
+                    <p>This approach has become much more attractive recently due to aggressive rate increases. Plan G averaging 9% annually, Plan N averaging 7.5%. When increases were lower and more predictable, traditional plans made sense. But with today's compounding increases year after year, the HDG Bundle offers a more financially sustainable long-term solution.</p>
+                </div>
+
+                <div class="faq-item">
+                    <h3>Why does High Deductible G have lower premium increases?</h3>
+                    <p>Two benefits working together: First, HDG typically has lower percentage increases (around 3% vs 9% for Plan G) because it attracts healthier individuals comfortable managing the deductible. Second, the key point: <strong>the 3% increase only applies to the small HDG portion</strong> ($40-65/month), not the full bundle. Your ancillary coverage ($70-80/month) is <strong>issue-age rated</strong> and rarely increases. So while Plan G applies 9% to the entire $138 premium (+$12.42), you only see 3% on $43 (+$1.29). That's the bundle advantage.</p>
+                </div>
+
+                <div class="faq-item">
+                    <h3>Wait, so the entire bundle premium doesn't increase by 3% each year?</h3>
+                    <p>Correct! With Plan G at $138/month, the 9% increase applies to the <strong>full amount</strong>. With the HDG Bundle at $120/month, the typical 3% increase only applies to the <strong>HDG portion</strong> (around $43). The ancillary coverage ($77) is issue-age rated and priced based on your enrollment age. It rarely increases. This is why your total bundle premium stays much more stable over time.</p>
+                </div>
+
+                <div class="faq-item">
+                    <h3>Are you just offering this bundle to get higher commissions?</h3>
+                    <p>We receive commissions on all insurance products we sell, and yes, the HDG Bundle results in higher total commissions since it includes multiple products. However, we genuinely believe this is the better long-term strategy for most people due to lower rate increases. For those with substantial savings who can handle the $2,950 deductible (2026 amount), HDG alone works well. But for most people, the ancillary coverage makes this strategy accessible while providing crucial protection. We recommend what's best for your situation.</p>
+                </div>
+
+                <div class="faq-item">
+                    <h3>What if High Deductible G doesn't end up having lower premium increases?</h3>
+                    <p>Even if HDG had the same 9% increase as Plan G (unlikely), you'd still win due to the <strong>lower starting premium</strong>. The math: 9% of $43 = $3.87/month vs. 9% of $138 = $12.42/month. That's <strong>$8.55 less</strong> in monthly increases, plus your ancillary coverage ($77) rarely increases. This worst-case scenario is unlikely anyway. HDG attracts healthier individuals comfortable managing a deductible, creating a lower-risk pool with fewer claims. Different risk pools mean different rate increases (historically 3% vs 9%). Either way, you're protected.</p>
+                </div>
+
+                <div class="faq-item">
+                    <h3>What are the gaps in this coverage? Is it really the same as Plan G?</h3>
+                    <p>No, it's not identical to Plan G, and we're upfront about that. With the HDG Bundle, you'll pay out-of-pocket for services not covered by the ancillary policies (like MRIs or outpatient surgery) until you meet the $2,950 annual deductible (2026 amount; increases annually). Every coverage option has trade-offs. There's no perfect solution. With the HDG Bundle, you're protected against catastrophic scenarios (cancer, heart attack, stroke, hospitalization) while dramatically reducing long-term premium increases.</p>
+                </div>
+            </div>
+
+            <div style="text-align: center; margin-top: 60px; padding: 50px 30px; background: linear-gradient(135deg, #f0f9ff 0%, #e0f2fe 100%); border-radius: 24px; border: 2px solid var(--primary-blue);">
+                <h3 style="font-size: 1.8rem; color: var(--text-dark); margin-bottom: 15px; font-weight: 800;">Questions Answered? Let's Build Your Bundle</h3>
+                <p style="font-size: 1.1rem; color: var(--text-light); margin-bottom: 30px;">Choose the option that works best for you</p>
+                <div style="display: flex; gap: 20px; justify-content: center; flex-wrap: wrap;">
+                    <a href="https://www.medicare.gov/medigap-supplemental-insurance-plans" target="_blank" rel="noopener noreferrer" style="display: inline-block; padding: 18px 35px; background: var(--primary-green); color: white; text-decoration: none; border-radius: 100px; font-weight: 700; font-size: 1.05rem; transition: all 0.3s ease; box-shadow: 0 8px 25px rgba(120, 172, 25, 0.3);">
+                        Research on Your Own
+                    </a>
+                    <a href="https://gmedicareteam.com/contact" style="display: inline-block; padding: 18px 35px; background: var(--primary-blue); color: white; text-decoration: none; border-radius: 100px; font-weight: 700; font-size: 1.05rem; transition: all 0.3s ease; box-shadow: 0 8px 25px rgba(9, 103, 183, 0.3);">
+                        Get Expert Help →
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-main">
+                    <div class="footer-brand">
+                        <h4>Giardini Medicare</h4>
+                        <p>Your transition to Medicare team</p>
+                    </div>
+
+                    <div class="footer-contact">
+                        <h4>Get In Touch</h4>
+                        <div class="footer-contact-item">
+                            <span class="footer-contact-icon">📞</span>
+                            <a href="tel:248-871-7756">(248) 871-7756</a>
+                        </div>
+                        <div class="footer-contact-item">
+                            <span class="footer-contact-icon">✉️</span>
+                            <a href="mailto:chris@gmedicareteam.com">chris@gmedicareteam.com</a>
+                        </div>
+                        <div class="footer-contact-item">
+                            <span class="footer-contact-icon">🌐</span>
+                            <a href="https://gmedicareteam.com" target="_blank" rel="noopener noreferrer">gmedicareteam.com</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="footer-bottom">
+                    <p>© 2024 Giardini Medicare. All rates are examples based on age 65 in specified zip codes.</p>
+                    <p>Actual rates may vary by age, location, and carrier. Premium increase projections are based on historical average rate increases from the past few years and are not guaranteed. Future rate increases may differ. The High Deductible Plan G annual deductible is $2,950 for 2026 and is subject to annual increases set by Medicare.</p>
+                    <p>This page is for educational purposes only and does not constitute professional financial or medical advice.</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>
